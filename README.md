@@ -87,12 +87,11 @@ Some observations from the dashboard:
 ## 📂 Project Structure
 
 ```text
-Sales-Customer-Analytics-PowerBI/
+Nykaa-dashboard/
 │
 ├── README.md
 │
-├── Dashboard/
-│   └── Sales_Customer_Analytics.pbix
+├── Nukaa_dashboard.pbix
 │
 ├── Screenshots/
 │   └── dashboard.png
