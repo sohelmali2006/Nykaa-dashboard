@@ -82,7 +82,7 @@ Some observations from the dashboard:
 
 ## 📷 Dashboard Preview
 
-![Power BI Sales and Customer Analytics Dashboard](assets/dashboard.png)
+![Power BI Sales and Customer Analytics Dashboard](Screenshot/dashboard.png)
 
 ## 📂 Project Structure
 
